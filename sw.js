@@ -1,6 +1,6 @@
 const CACHE = "yussxy-v1";
 const ICON_URL = "icon-192.png";
-const BADGE_URL = "badge-72.png";
+const BADGE_URL = "badge-xy-96.png";
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.add("./")).catch(() => {}));
