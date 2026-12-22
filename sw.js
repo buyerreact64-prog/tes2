@@ -29,7 +29,7 @@ self.addEventListener("push", (event) => {
     badge: BADGE_URL,
     data: { url: data.url || "./" },
     vibrate: [200, 100, 200],
-    tag: "yussxy-notif",
+    tag: data.tag || ("yussxy-" + Date.now() + "-" + Math.random().toString(36).slice(2, 6)),
     renotify: true
   };
 
